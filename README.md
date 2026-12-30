@@ -29,8 +29,6 @@ During my internship, I worked on client projects and Proof of Concept (POC) ass
 
 The internship completion certificate is included in this repository as supporting documentation of my professional experience.
 
-**Certificate:** `Rubixe Internship Certificate.pdf`
-
 ## Career Interests
 
 I am interested in opportunities in Data Analytics, MIS Analysis, and related analytical roles where I can apply my technical knowledge, project experience, and analytical skills to support business decision-making.
